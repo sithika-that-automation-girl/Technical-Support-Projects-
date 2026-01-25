@@ -1,0 +1,12 @@
+@echo off
+title Network Diagnostic Tool
+echo Running network diagnostics...
+echo Please wait, this may take a minute.
+echo.
+
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0Network_Diagnostic.ps1"
+
+echo.
+echo Diagnostic complete.
+echo Please send Network_Report.zip from your Desktop to IT Support.
+pause
